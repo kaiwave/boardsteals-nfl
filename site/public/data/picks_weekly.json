@@ -3,726 +3,86 @@
     "is_season_active": true,
     "season": 2026,
     "last_completed_season": 2025,
-    "current_week": 11
+    "current_week": 12
   },
   "players": [
-    {
-      "id": "00-0041013",
-      "name": "Emmett Johnson",
-      "team": "KC",
-      "position": "RB",
-      "week": 11,
-      "rating": 86.8,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/avdz4njz1slqn7ktqcuq",
-      "main_stats": {
-        "expected_points": 14.8,
-        "actual_points": 22.9,
-        "season_avg": 12.0
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 4
-        },
-        {
-          "label": "Carries",
-          "value": 23
-        },
-        {
-          "label": "Receptions",
-          "value": 4
-        },
-        {
-          "label": "Rec Yds",
-          "value": 38
-        },
-        {
-          "label": "Rush Yds",
-          "value": 105
-        },
-        {
-          "label": "WOPR",
-          "value": 0.14
-        }
-      ]
-    },
     {
       "id": "00-0037247",
       "name": "George Pickens",
       "team": "DAL",
       "position": "WR",
-      "week": 11,
-      "rating": 84.0,
+      "week": 12,
+      "rating": 99.9,
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/cbpyykoguf7rsxezqzvk",
       "main_stats": {
-        "expected_points": 24.2,
-        "actual_points": 24.7,
-        "season_avg": 17.2
+        "expected_points": 28.4,
+        "actual_points": 26.3,
+        "season_avg": 16.7
       },
       "detail_stats": [
         {
           "label": "Targets",
-          "value": 10
+          "value": 9
         },
         {
           "label": "Carries",
-          "value": 1
+          "value": 0
         },
         {
           "label": "Receptions",
-          "value": 7
+          "value": 5
         },
         {
           "label": "Rec Yds",
-          "value": 102
+          "value": 67
         },
         {
           "label": "Rush Yds",
-          "value": 6
+          "value": 0
         },
         {
           "label": "WOPR",
-          "value": 0.82
+          "value": 0.86
         }
       ]
     },
     {
-      "id": "00-0038606",
-      "name": "Parker Washington",
-      "team": "JAX",
-      "position": "WR",
-      "week": 11,
-      "rating": 82.9,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/yn0hc5xrz5nqeccg8two",
+      "id": "00-0041013",
+      "name": "Emmett Johnson",
+      "team": "KC",
+      "position": "RB",
+      "week": 12,
+      "rating": 99.9,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/avdz4njz1slqn7ktqcuq",
       "main_stats": {
-        "expected_points": 24.3,
-        "actual_points": 20.2,
-        "season_avg": 15.6
+        "expected_points": 18.6,
+        "actual_points": 26.3,
+        "season_avg": 12.7
       },
       "detail_stats": [
         {
           "label": "Targets",
+          "value": 4
+        },
+        {
+          "label": "Carries",
           "value": 17
         },
         {
-          "label": "Carries",
-          "value": 0
-        },
-        {
-          "label": "Receptions",
-          "value": 8
-        },
-        {
-          "label": "Rec Yds",
-          "value": 103
-        },
-        {
-          "label": "Rush Yds",
-          "value": 0
-        },
-        {
-          "label": "WOPR",
-          "value": 0.89
-        }
-      ]
-    },
-    {
-      "id": "00-0040705",
-      "name": "Chimere Dike",
-      "team": "TEN",
-      "position": "WR",
-      "week": 11,
-      "rating": 82.2,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/jcxkarajirurpxlxl1rj",
-      "main_stats": {
-        "expected_points": 11.4,
-        "actual_points": 11.8,
-        "season_avg": 4.7
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 7
-        },
-        {
-          "label": "Carries",
-          "value": 1
-        },
-        {
-          "label": "Receptions",
-          "value": 6
-        },
-        {
-          "label": "Rec Yds",
-          "value": 69
-        },
-        {
-          "label": "Rush Yds",
-          "value": 4
-        },
-        {
-          "label": "WOPR",
-          "value": 0.57
-        }
-      ]
-    },
-    {
-      "id": "00-0040363",
-      "name": "Keleki Latu",
-      "team": "BUF",
-      "position": "TE",
-      "week": 11,
-      "rating": 79.6,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/yppefrczshhvnyrgghsi",
-      "main_stats": {
-        "expected_points": 4.7,
-        "actual_points": 4.5,
-        "season_avg": 1.5
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 4
-        },
-        {
-          "label": "Carries",
-          "value": 0
-        },
-        {
-          "label": "Receptions",
-          "value": 1
-        },
-        {
-          "label": "Rec Yds",
-          "value": 30
-        },
-        {
-          "label": "Rush Yds",
-          "value": 0
-        },
-        {
-          "label": "WOPR",
-          "value": 0.23
-        }
-      ]
-    },
-    {
-      "id": "00-0036919",
-      "name": "Kenny Gainwell",
-      "team": "TB",
-      "position": "RB",
-      "week": 11,
-      "rating": 78.2,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/eo62l8ec8e3lzt86ihth",
-      "main_stats": {
-        "expected_points": 12.1,
-        "actual_points": 11.5,
-        "season_avg": 7.3
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 5
-        },
-        {
-          "label": "Carries",
-          "value": 4
-        },
-        {
           "label": "Receptions",
           "value": 4
         },
         {
           "label": "Rec Yds",
-          "value": 43
+          "value": 24
         },
         {
           "label": "Rush Yds",
-          "value": 16
+          "value": 72
         },
         {
           "label": "WOPR",
-          "value": 0.28
-        }
-      ]
-    },
-    {
-      "id": "00-0039923",
-      "name": "J.J. McCarthy",
-      "team": "NYG",
-      "position": "QB",
-      "week": 11,
-      "rating": 78.2,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/eeecyzrxuih3pv2sywvx",
-      "main_stats": {
-        "expected_points": 26.8,
-        "actual_points": 12.9,
-        "season_avg": 10.6
-      },
-      "detail_stats": [
-        {
-          "label": "Pass Att",
-          "value": 38
-        },
-        {
-          "label": "Pass Yds",
-          "value": 173
-        },
-        {
-          "label": "Pass TDs",
-          "value": 1
-        },
-        {
-          "label": "Carries",
-          "value": 7
-        },
-        {
-          "label": "Rush Yds",
-          "value": 33
-        },
-        {
-          "label": "INTs",
-          "value": 0
-        }
-      ]
-    },
-    {
-      "id": "00-0037740",
-      "name": "Garrett Wilson",
-      "team": "NYJ",
-      "position": "WR",
-      "week": 11,
-      "rating": 77.2,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/bo2gf1ohffbzo0rd71kp",
-      "main_stats": {
-        "expected_points": 24.2,
-        "actual_points": 12.9,
-        "season_avg": 13.8
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 5
-        },
-        {
-          "label": "Carries",
-          "value": 0
-        },
-        {
-          "label": "Receptions",
-          "value": 3
-        },
-        {
-          "label": "Rec Yds",
-          "value": 39
-        },
-        {
-          "label": "Rush Yds",
-          "value": 0
-        },
-        {
-          "label": "WOPR",
-          "value": 0.52
-        }
-      ]
-    },
-    {
-      "id": "00-0040676",
-      "name": "Cam Ward",
-      "team": "TEN",
-      "position": "QB",
-      "week": 11,
-      "rating": 77.1,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/l7iuimdeqgmmhdzdhl67",
-      "main_stats": {
-        "expected_points": 25.5,
-        "actual_points": 22.5,
-        "season_avg": 14.0
-      },
-      "detail_stats": [
-        {
-          "label": "Pass Att",
-          "value": 30
-        },
-        {
-          "label": "Pass Yds",
-          "value": 248
-        },
-        {
-          "label": "Pass TDs",
-          "value": 2
-        },
-        {
-          "label": "Carries",
-          "value": 2
-        },
-        {
-          "label": "Rush Yds",
-          "value": 3
-        },
-        {
-          "label": "INTs",
-          "value": 0
-        }
-      ]
-    },
-    {
-      "id": "00-0040584",
-      "name": "Gunnar Helm",
-      "team": "TEN",
-      "position": "TE",
-      "week": 11,
-      "rating": 75.8,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/vxm3tzziboxezsb9thjm",
-      "main_stats": {
-        "expected_points": 7.2,
-        "actual_points": 7.4,
-        "season_avg": 4.7
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 3
-        },
-        {
-          "label": "Carries",
-          "value": 0
-        },
-        {
-          "label": "Receptions",
-          "value": 2
-        },
-        {
-          "label": "Rec Yds",
-          "value": 14
-        },
-        {
-          "label": "Rush Yds",
-          "value": 0
-        },
-        {
-          "label": "WOPR",
-          "value": 0.18
-        }
-      ]
-    },
-    {
-      "id": "00-0033881",
-      "name": "Evan Engram",
-      "team": "DEN",
-      "position": "TE",
-      "week": 11,
-      "rating": 75.0,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/nucl2dxmpvhlywhyro8o",
-      "main_stats": {
-        "expected_points": 8.3,
-        "actual_points": 6.9,
-        "season_avg": 5.3
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 8
-        },
-        {
-          "label": "Carries",
-          "value": 0
-        },
-        {
-          "label": "Receptions",
-          "value": 6
-        },
-        {
-          "label": "Rec Yds",
-          "value": 74
-        },
-        {
-          "label": "Rush Yds",
-          "value": 0
-        },
-        {
-          "label": "WOPR",
-          "value": 0.52
-        }
-      ]
-    },
-    {
-      "id": "00-0031610",
-      "name": "Darren Waller",
-      "team": "CAR",
-      "position": "TE",
-      "week": 11,
-      "rating": 74.7,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/t0advoaoix6fvhu6zs5e",
-      "main_stats": {
-        "expected_points": 11.0,
-        "actual_points": 11.5,
-        "season_avg": 8.8
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 3
-        },
-        {
-          "label": "Carries",
-          "value": 0
-        },
-        {
-          "label": "Receptions",
-          "value": 3
-        },
-        {
-          "label": "Rec Yds",
-          "value": 42
-        },
-        {
-          "label": "Rush Yds",
-          "value": 0
-        },
-        {
-          "label": "WOPR",
-          "value": 0.25
-        }
-      ]
-    },
-    {
-      "id": "00-0033077",
-      "name": "Dak Prescott",
-      "team": "DAL",
-      "position": "QB",
-      "week": 11,
-      "rating": 74.0,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/yvscmqq1qki8zfsemmcd",
-      "main_stats": {
-        "expected_points": 31.2,
-        "actual_points": 29.9,
-        "season_avg": 21.3
-      },
-      "detail_stats": [
-        {
-          "label": "Pass Att",
-          "value": 33
-        },
-        {
-          "label": "Pass Yds",
-          "value": 325
-        },
-        {
-          "label": "Pass TDs",
-          "value": 4
-        },
-        {
-          "label": "Carries",
-          "value": 4
-        },
-        {
-          "label": "Rush Yds",
-          "value": 9
-        },
-        {
-          "label": "INTs",
-          "value": 0
-        }
-      ]
-    },
-    {
-      "id": "00-0038679",
-      "name": "Tyrell Shavers",
-      "team": "BUF",
-      "position": "WR",
-      "week": 11,
-      "rating": 73.7,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/gbw0qf2xam6k8eygeoy8",
-      "main_stats": {
-        "expected_points": 8.7,
-        "actual_points": 0.0,
-        "season_avg": 0.0
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 2
-        },
-        {
-          "label": "Carries",
-          "value": 0
-        },
-        {
-          "label": "Receptions",
-          "value": 0
-        },
-        {
-          "label": "Rec Yds",
-          "value": 0
-        },
-        {
-          "label": "Rush Yds",
-          "value": 0
-        },
-        {
-          "label": "WOPR",
-          "value": 0.2
-        }
-      ]
-    },
-    {
-      "id": "00-0035261",
-      "name": "Tony Pollard",
-      "team": "TEN",
-      "position": "RB",
-      "week": 11,
-      "rating": 72.9,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/u4poetcrbxffcuyglmj8",
-      "main_stats": {
-        "expected_points": 17.0,
-        "actual_points": 21.2,
-        "season_avg": 15.1
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 1
-        },
-        {
-          "label": "Carries",
-          "value": 21
-        },
-        {
-          "label": "Receptions",
-          "value": 0
-        },
-        {
-          "label": "Rec Yds",
-          "value": 0
-        },
-        {
-          "label": "Rush Yds",
-          "value": 110
-        },
-        {
-          "label": "WOPR",
-          "value": 0.09
-        }
-      ]
-    },
-    {
-      "id": "00-0040014",
-      "name": "Kyle McCord",
-      "team": "MIA",
-      "position": "QB",
-      "week": 11,
-      "rating": 72.8,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/dyekrxw6yeuspzik5pg3",
-      "main_stats": {
-        "expected_points": 24.1,
-        "actual_points": 8.9,
-        "season_avg": 8.9
-      },
-      "detail_stats": [
-        {
-          "label": "Pass Att",
-          "value": 33
-        },
-        {
-          "label": "Pass Yds",
-          "value": 102
-        },
-        {
-          "label": "Pass TDs",
-          "value": 0
-        },
-        {
-          "label": "Carries",
-          "value": 2
-        },
-        {
-          "label": "Rush Yds",
-          "value": 9
-        },
-        {
-          "label": "INTs",
-          "value": 1
-        }
-      ]
-    },
-    {
-      "id": "00-0036309",
-      "name": "Darnell Mooney",
-      "team": "NYG",
-      "position": "WR",
-      "week": 11,
-      "rating": 72.4,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/eaejonwaflt9drrs9ika",
-      "main_stats": {
-        "expected_points": 11.6,
-        "actual_points": 3.6,
-        "season_avg": 3.4
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 5
-        },
-        {
-          "label": "Carries",
-          "value": 0
-        },
-        {
-          "label": "Receptions",
-          "value": 0
-        },
-        {
-          "label": "Rec Yds",
-          "value": 0
-        },
-        {
-          "label": "Rush Yds",
-          "value": 0
-        },
-        {
-          "label": "WOPR",
-          "value": 0.45
-        }
-      ]
-    },
-    {
-      "id": "00-0040715",
-      "name": "Cam Skattebo",
-      "team": "NYG",
-      "position": "RB",
-      "week": 11,
-      "rating": 72.0,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/hlggiqdfvj1f4kntkafr",
-      "main_stats": {
-        "expected_points": 16.0,
-        "actual_points": 18.0,
-        "season_avg": 13.4
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 7
-        },
-        {
-          "label": "Carries",
-          "value": 14
-        },
-        {
-          "label": "Receptions",
-          "value": 3
-        },
-        {
-          "label": "Rec Yds",
-          "value": 14
-        },
-        {
-          "label": "Rush Yds",
-          "value": 34
-        },
-        {
-          "label": "WOPR",
-          "value": 0.25
+          "value": 0.19
         }
       ]
     },
@@ -731,198 +91,38 @@
       "name": "Cade Otton",
       "team": "TB",
       "position": "TE",
-      "week": 11,
-      "rating": 71.5,
+      "week": 12,
+      "rating": 90.3,
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/yanr6h9aplae3jyzimf7",
       "main_stats": {
-        "expected_points": 9.8,
-        "actual_points": 2.8,
-        "season_avg": 5.1
+        "expected_points": 12.1,
+        "actual_points": 6.4,
+        "season_avg": 5.7
       },
       "detail_stats": [
         {
           "label": "Targets",
-          "value": 3
-        },
-        {
-          "label": "Carries",
-          "value": 0
-        },
-        {
-          "label": "Receptions",
-          "value": 1
-        },
-        {
-          "label": "Rec Yds",
           "value": 8
         },
         {
-          "label": "Rush Yds",
-          "value": 0
-        },
-        {
-          "label": "WOPR",
-          "value": 0.3
-        }
-      ]
-    },
-    {
-      "id": "00-0035689",
-      "name": "Dawson Knox",
-      "team": "BUF",
-      "position": "TE",
-      "week": 11,
-      "rating": 70.4,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/ihlvyh95aub97tfklmr1",
-      "main_stats": {
-        "expected_points": 5.3,
-        "actual_points": 4.8,
-        "season_avg": 3.4
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 3
-        },
-        {
           "label": "Carries",
           "value": 0
         },
         {
           "label": "Receptions",
-          "value": 2
-        },
-        {
-          "label": "Rec Yds",
-          "value": 31
-        },
-        {
-          "label": "Rush Yds",
-          "value": 0
-        },
-        {
-          "label": "WOPR",
-          "value": 0.12
-        }
-      ]
-    },
-    {
-      "id": "00-0039398",
-      "name": "Joe Milton III",
-      "team": "PHI",
-      "position": "QB",
-      "week": 11,
-      "rating": 70.1,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/tsj9lobse1gxzanf39dt",
-      "main_stats": {
-        "expected_points": 23.6,
-        "actual_points": 9.8,
-        "season_avg": 9.8
-      },
-      "detail_stats": [
-        {
-          "label": "Pass Att",
-          "value": 21
-        },
-        {
-          "label": "Pass Yds",
-          "value": 141
-        },
-        {
-          "label": "Pass TDs",
-          "value": 0
-        },
-        {
-          "label": "Carries",
           "value": 5
         },
         {
-          "label": "Rush Yds",
-          "value": 7
+          "label": "Rec Yds",
+          "value": 60
         },
         {
-          "label": "INTs",
+          "label": "Rush Yds",
           "value": 0
-        }
-      ]
-    },
-    {
-      "id": "00-0033699",
-      "name": "Austin Ekeler",
-      "team": "WAS",
-      "position": "RB",
-      "week": 11,
-      "rating": 70.0,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/sldndpn2zwt4uhkj2zks",
-      "main_stats": {
-        "expected_points": 8.6,
-        "actual_points": 7.0,
-        "season_avg": 5.0
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 3
-        },
-        {
-          "label": "Carries",
-          "value": 7
-        },
-        {
-          "label": "Receptions",
-          "value": 2
-        },
-        {
-          "label": "Rec Yds",
-          "value": 3
-        },
-        {
-          "label": "Rush Yds",
-          "value": 41
         },
         {
           "label": "WOPR",
-          "value": 0.1
-        }
-      ]
-    },
-    {
-      "id": "00-0041496",
-      "name": "Jonah Coleman",
-      "team": "DEN",
-      "position": "RB",
-      "week": 11,
-      "rating": 69.8,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/qbauucaxakkhtxihuvmr",
-      "main_stats": {
-        "expected_points": 15.7,
-        "actual_points": 24.7,
-        "season_avg": 16.3
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 5
-        },
-        {
-          "label": "Carries",
-          "value": 24
-        },
-        {
-          "label": "Receptions",
-          "value": 4
-        },
-        {
-          "label": "Rec Yds",
-          "value": 18
-        },
-        {
-          "label": "Rush Yds",
-          "value": 111
-        },
-        {
-          "label": "WOPR",
-          "value": 0.22
+          "value": 0.39
         }
       ]
     },
@@ -931,98 +131,18 @@
       "name": "Simi Fehoko",
       "team": "ARI",
       "position": "WR",
-      "week": 11,
-      "rating": 69.6,
+      "week": 12,
+      "rating": 82.4,
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/eep30drknwucjdj6tivh",
       "main_stats": {
-        "expected_points": 7.4,
-        "actual_points": 3.7,
-        "season_avg": 1.5
+        "expected_points": 10.5,
+        "actual_points": 6.6,
+        "season_avg": 2.3
       },
       "detail_stats": [
         {
           "label": "Targets",
-          "value": 5
-        },
-        {
-          "label": "Carries",
-          "value": 3
-        },
-        {
-          "label": "Receptions",
-          "value": 1
-        },
-        {
-          "label": "Rec Yds",
-          "value": 2
-        },
-        {
-          "label": "Rush Yds",
           "value": 7
-        },
-        {
-          "label": "WOPR",
-          "value": 0.47
-        }
-      ]
-    },
-    {
-      "id": "00-0034975",
-      "name": "Justice Hill",
-      "team": "BAL",
-      "position": "RB",
-      "week": 11,
-      "rating": 69.2,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/fuodbrwvianete2gy5ag",
-      "main_stats": {
-        "expected_points": 8.0,
-        "actual_points": 15.5,
-        "season_avg": 8.1
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 5
-        },
-        {
-          "label": "Carries",
-          "value": 6
-        },
-        {
-          "label": "Receptions",
-          "value": 4
-        },
-        {
-          "label": "Rec Yds",
-          "value": 27
-        },
-        {
-          "label": "Rush Yds",
-          "value": 69
-        },
-        {
-          "label": "WOPR",
-          "value": 0.2
-        }
-      ]
-    },
-    {
-      "id": "00-0040154",
-      "name": "Tai Felton",
-      "team": "MIN",
-      "position": "WR",
-      "week": 11,
-      "rating": 67.9,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/gylfmv9ivsu0rsc1g5uo",
-      "main_stats": {
-        "expected_points": 9.6,
-        "actual_points": 5.5,
-        "season_avg": 3.9
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 12
         },
         {
           "label": "Carries",
@@ -1030,11 +150,211 @@
         },
         {
           "label": "Receptions",
-          "value": 6
+          "value": 4
         },
         {
           "label": "Rec Yds",
-          "value": 42
+          "value": 49
+        },
+        {
+          "label": "Rush Yds",
+          "value": 0
+        },
+        {
+          "label": "WOPR",
+          "value": 0.64
+        }
+      ]
+    },
+    {
+      "id": "00-0033881",
+      "name": "Evan Engram",
+      "team": "DEN",
+      "position": "TE",
+      "week": 12,
+      "rating": 79.9,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/nucl2dxmpvhlywhyro8o",
+      "main_stats": {
+        "expected_points": 8.0,
+        "actual_points": 6.9,
+        "season_avg": 4.8
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 2
+        },
+        {
+          "label": "Carries",
+          "value": 0
+        },
+        {
+          "label": "Receptions",
+          "value": 0
+        },
+        {
+          "label": "Rec Yds",
+          "value": 0
+        },
+        {
+          "label": "Rush Yds",
+          "value": 0
+        },
+        {
+          "label": "WOPR",
+          "value": 0.09
+        }
+      ]
+    },
+    {
+      "id": "00-0039923",
+      "name": "J.J. McCarthy",
+      "team": "NYG",
+      "position": "QB",
+      "week": 12,
+      "rating": 79.7,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/eeecyzrxuih3pv2sywvx",
+      "main_stats": {
+        "expected_points": 27.4,
+        "actual_points": 14.7,
+        "season_avg": 10.8
+      },
+      "detail_stats": [
+        {
+          "label": "Pass Att",
+          "value": 22
+        },
+        {
+          "label": "Pass Yds",
+          "value": 268
+        },
+        {
+          "label": "Pass TDs",
+          "value": 1
+        },
+        {
+          "label": "Carries",
+          "value": 3
+        },
+        {
+          "label": "Rush Yds",
+          "value": -1
+        },
+        {
+          "label": "INTs",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "00-0039738",
+      "name": "Blake Corum",
+      "team": "LA",
+      "position": "RB",
+      "week": 12,
+      "rating": 79.2,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/axzqbqjkrbwfzodwwakq",
+      "main_stats": {
+        "expected_points": 16.7,
+        "actual_points": 20.4,
+        "season_avg": 13.1
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 3
+        },
+        {
+          "label": "Carries",
+          "value": 32
+        },
+        {
+          "label": "Receptions",
+          "value": 2
+        },
+        {
+          "label": "Rec Yds",
+          "value": 21
+        },
+        {
+          "label": "Rush Yds",
+          "value": 184
+        },
+        {
+          "label": "WOPR",
+          "value": 0.08
+        }
+      ]
+    },
+    {
+      "id": "00-0036912",
+      "name": "DeVonta Smith",
+      "team": "PHI",
+      "position": "WR",
+      "week": 12,
+      "rating": 79.1,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/k724kq3hyv7jc0y9s03x",
+      "main_stats": {
+        "expected_points": 27.6,
+        "actual_points": 24.2,
+        "season_avg": 20.2
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 14
+        },
+        {
+          "label": "Carries",
+          "value": 0
+        },
+        {
+          "label": "Receptions",
+          "value": 11
+        },
+        {
+          "label": "Rec Yds",
+          "value": 200
+        },
+        {
+          "label": "Rush Yds",
+          "value": 0
+        },
+        {
+          "label": "WOPR",
+          "value": 1.04
+        }
+      ]
+    },
+    {
+      "id": "00-0036407",
+      "name": "Jerry Jeudy",
+      "team": "CLE",
+      "position": "WR",
+      "week": 12,
+      "rating": 76.1,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/szca1v9butuqkjs7ekpm",
+      "main_stats": {
+        "expected_points": 12.8,
+        "actual_points": 11.0,
+        "season_avg": 6.6
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 8
+        },
+        {
+          "label": "Carries",
+          "value": 0
+        },
+        {
+          "label": "Receptions",
+          "value": 5
+        },
+        {
+          "label": "Rec Yds",
+          "value": 70
         },
         {
           "label": "Rush Yds",
@@ -1047,57 +367,57 @@
       ]
     },
     {
-      "id": "00-0036358",
-      "name": "CeeDee Lamb",
-      "team": "DAL",
-      "position": "WR",
-      "week": 11,
-      "rating": 67.9,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/mbblzwtynxr15ovzkevi",
+      "id": "00-0040666",
+      "name": "Omarion Hampton",
+      "team": "LAC",
+      "position": "RB",
+      "week": 12,
+      "rating": 75.4,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/lf2jxvxnbexlinoydbej",
       "main_stats": {
-        "expected_points": 25.9,
-        "actual_points": 28.6,
-        "season_avg": 22.9
+        "expected_points": 14.9,
+        "actual_points": 15.9,
+        "season_avg": 10.9
       },
       "detail_stats": [
         {
           "label": "Targets",
-          "value": 12
+          "value": 2
         },
         {
           "label": "Carries",
-          "value": 0
+          "value": 22
         },
         {
           "label": "Receptions",
-          "value": 11
+          "value": 2
         },
         {
           "label": "Rec Yds",
-          "value": 132
+          "value": 19
         },
         {
           "label": "Rush Yds",
-          "value": 0
+          "value": 100
         },
         {
           "label": "WOPR",
-          "value": 0.84
+          "value": 0.1
         }
       ]
     },
     {
-      "id": "00-0036322",
-      "name": "Justin Jefferson",
-      "team": "MIN",
+      "id": "00-0039919",
+      "name": "Rome Odunze",
+      "team": "CHI",
       "position": "WR",
-      "week": 11,
-      "rating": 67.5,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/tzx1iqbxxa1807m6olwj",
+      "week": 12,
+      "rating": 74.2,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/kqxetflykjn9clz04k68",
       "main_stats": {
-        "expected_points": 20.7,
-        "actual_points": 13.6,
-        "season_avg": 13.9
+        "expected_points": 16.2,
+        "actual_points": 17.1,
+        "season_avg": 11.5
       },
       "detail_stats": [
         {
@@ -1106,55 +426,15 @@
         },
         {
           "label": "Carries",
-          "value": 1
-        },
-        {
-          "label": "Receptions",
-          "value": 7
-        },
-        {
-          "label": "Rec Yds",
-          "value": 86
-        },
-        {
-          "label": "Rush Yds",
-          "value": 1
-        },
-        {
-          "label": "WOPR",
-          "value": 0.54
-        }
-      ]
-    },
-    {
-      "id": "00-0037809",
-      "name": "Chig Okonkwo",
-      "team": "WAS",
-      "position": "TE",
-      "week": 11,
-      "rating": 67.5,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/pzcez6pi9tpdqkmjjnzk",
-      "main_stats": {
-        "expected_points": 9.1,
-        "actual_points": 9.6,
-        "season_avg": 8.0
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 5
-        },
-        {
-          "label": "Carries",
           "value": 0
         },
         {
           "label": "Receptions",
-          "value": 4
+          "value": 6
         },
         {
           "label": "Rec Yds",
-          "value": 66
+          "value": 87
         },
         {
           "label": "Rush Yds",
@@ -1162,87 +442,47 @@
         },
         {
           "label": "WOPR",
-          "value": 0.33
+          "value": 0.62
         }
       ]
     },
     {
-      "id": "00-0041051",
-      "name": "Zavion Thomas",
-      "team": "CHI",
-      "position": "WR",
-      "week": 11,
-      "rating": 67.4,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/oqdpvuf3w45eelcjblq7",
+      "id": "00-0034855",
+      "name": "Baker Mayfield",
+      "team": "TB",
+      "position": "QB",
+      "week": 12,
+      "rating": 74.0,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/gjb8e69jtt1ffqf1afue",
       "main_stats": {
-        "expected_points": 7.9,
-        "actual_points": 4.8,
-        "season_avg": 2.7
+        "expected_points": 26.0,
+        "actual_points": 13.2,
+        "season_avg": 11.1
       },
       "detail_stats": [
         {
-          "label": "Targets",
-          "value": 3
+          "label": "Pass Att",
+          "value": 46
         },
         {
-          "label": "Carries",
+          "label": "Pass Yds",
+          "value": 323
+        },
+        {
+          "label": "Pass TDs",
           "value": 1
         },
         {
-          "label": "Receptions",
+          "label": "Carries",
           "value": 2
         },
         {
-          "label": "Rec Yds",
-          "value": 56
-        },
-        {
           "label": "Rush Yds",
-          "value": 30
+          "value": 20
         },
         {
-          "label": "WOPR",
-          "value": 0.49
-        }
-      ]
-    },
-    {
-      "id": "00-0041125",
-      "name": "Seth McGowan",
-      "team": "IND",
-      "position": "RB",
-      "week": 11,
-      "rating": 67.0,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/f4h7kmayu7kqncha3f6v",
-      "main_stats": {
-        "expected_points": 5.5,
-        "actual_points": 8.9,
-        "season_avg": 4.4
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 1
-        },
-        {
-          "label": "Carries",
-          "value": 3
-        },
-        {
-          "label": "Receptions",
-          "value": 1
-        },
-        {
-          "label": "Rec Yds",
-          "value": 1
-        },
-        {
-          "label": "Rush Yds",
-          "value": 7
-        },
-        {
-          "label": "WOPR",
-          "value": 0.06
+          "label": "INTs",
+          "value": 2
         }
       ]
     },
@@ -1251,430 +491,30 @@
       "name": "Jakobi Meyers",
       "team": "JAX",
       "position": "WR",
-      "week": 11,
-      "rating": 67.0,
+      "week": 12,
+      "rating": 73.6,
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/zrs4ij8mvw7wr1uujwew",
       "main_stats": {
-        "expected_points": 15.6,
-        "actual_points": 9.8,
-        "season_avg": 9.4
+        "expected_points": 17.6,
+        "actual_points": 10.3,
+        "season_avg": 9.7
       },
       "detail_stats": [
         {
           "label": "Targets",
-          "value": 10
-        },
-        {
-          "label": "Carries",
-          "value": 0
-        },
-        {
-          "label": "Receptions",
-          "value": 4
-        },
-        {
-          "label": "Rec Yds",
-          "value": 85
-        },
-        {
-          "label": "Rush Yds",
-          "value": 0
-        },
-        {
-          "label": "WOPR",
-          "value": 0.48
-        }
-      ]
-    },
-    {
-      "id": "00-0036271",
-      "name": "Quez Watkins",
-      "team": "IND",
-      "position": "WR",
-      "week": 11,
-      "rating": 66.8,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/w3szyykihsngaeq3906b",
-      "main_stats": {
-        "expected_points": 10.0,
-        "actual_points": 3.6,
-        "season_avg": 3.6
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 3
-        },
-        {
-          "label": "Carries",
-          "value": 0
-        },
-        {
-          "label": "Receptions",
-          "value": 1
-        },
-        {
-          "label": "Rec Yds",
-          "value": 26
-        },
-        {
-          "label": "Rush Yds",
-          "value": 0
-        },
-        {
-          "label": "WOPR",
-          "value": 0.4
-        }
-      ]
-    },
-    {
-      "id": "00-0041523",
-      "name": "Caleb Douglas",
-      "team": "MIA",
-      "position": "WR",
-      "week": 11,
-      "rating": 66.6,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/h0ds6lir4svszjcpc3hr",
-      "main_stats": {
-        "expected_points": 18.1,
-        "actual_points": 9.4,
-        "season_avg": 10.8
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 10
-        },
-        {
-          "label": "Carries",
-          "value": 0
-        },
-        {
-          "label": "Receptions",
-          "value": 2
-        },
-        {
-          "label": "Rec Yds",
-          "value": 30
-        },
-        {
-          "label": "Rush Yds",
-          "value": 0
-        },
-        {
-          "label": "WOPR",
-          "value": 0.74
-        }
-      ]
-    },
-    {
-      "id": "00-0038705",
-      "name": "Emari Demercado",
-      "team": "HOU",
-      "position": "RB",
-      "week": 11,
-      "rating": 66.3,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/wojuvwuzqhesa93iwlzd",
-      "main_stats": {
-        "expected_points": 5.6,
-        "actual_points": 3.6,
-        "season_avg": 2.5
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 2
-        },
-        {
-          "label": "Carries",
-          "value": 5
-        },
-        {
-          "label": "Receptions",
-          "value": 2
-        },
-        {
-          "label": "Rec Yds",
-          "value": -4
-        },
-        {
-          "label": "Rush Yds",
-          "value": 33
-        },
-        {
-          "label": "WOPR",
-          "value": 0.07
-        }
-      ]
-    },
-    {
-      "id": "00-0039361",
-      "name": "Bucky Irving",
-      "team": "TB",
-      "position": "RB",
-      "week": 11,
-      "rating": 66.1,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/vkc00rvnix3f2b96vkwo",
-      "main_stats": {
-        "expected_points": 18.6,
-        "actual_points": 23.5,
-        "season_avg": 18.2
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 4
-        },
-        {
-          "label": "Carries",
-          "value": 18
-        },
-        {
-          "label": "Receptions",
-          "value": 3
-        },
-        {
-          "label": "Rec Yds",
-          "value": 32
-        },
-        {
-          "label": "Rush Yds",
-          "value": 68
-        },
-        {
-          "label": "WOPR",
-          "value": 0.25
-        }
-      ]
-    },
-    {
-      "id": "00-0034844",
-      "name": "Saquon Barkley",
-      "team": "PHI",
-      "position": "RB",
-      "week": 11,
-      "rating": 65.9,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/qcayrzjpura2zydszonh",
-      "main_stats": {
-        "expected_points": 11.3,
-        "actual_points": 11.4,
-        "season_avg": 9.0
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 0
-        },
-        {
-          "label": "Carries",
-          "value": 17
-        },
-        {
-          "label": "Receptions",
-          "value": 0
-        },
-        {
-          "label": "Rec Yds",
-          "value": 0
-        },
-        {
-          "label": "Rush Yds",
-          "value": 75
-        },
-        {
-          "label": "WOPR",
-          "value": 0.0
-        }
-      ]
-    },
-    {
-      "id": "00-0040506",
-      "name": "Myles Price",
-      "team": "MIN",
-      "position": "WR",
-      "week": 11,
-      "rating": 65.8,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/zsjrzuziooij49ubg0lx",
-      "main_stats": {
-        "expected_points": 6.1,
-        "actual_points": 7.4,
-        "season_avg": 3.0
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 2
-        },
-        {
-          "label": "Carries",
-          "value": 0
-        },
-        {
-          "label": "Receptions",
-          "value": 2
-        },
-        {
-          "label": "Rec Yds",
-          "value": 26
-        },
-        {
-          "label": "Rush Yds",
-          "value": 0
-        },
-        {
-          "label": "WOPR",
-          "value": 0.09
-        }
-      ]
-    },
-    {
-      "id": "00-0036422",
-      "name": "Adam Trautman",
-      "team": "DEN",
-      "position": "TE",
-      "week": 11,
-      "rating": 65.5,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/bqsgkwkfolczyrxmdp1j",
-      "main_stats": {
-        "expected_points": 3.3,
-        "actual_points": 5.2,
-        "season_avg": 3.1
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 1
-        },
-        {
-          "label": "Carries",
-          "value": 0
-        },
-        {
-          "label": "Receptions",
-          "value": 1
-        },
-        {
-          "label": "Rec Yds",
-          "value": 1
-        },
-        {
-          "label": "Rush Yds",
-          "value": 0
-        },
-        {
-          "label": "WOPR",
-          "value": 0.05
-        }
-      ]
-    },
-    {
-      "id": "00-0039732",
-      "name": "Bo Nix",
-      "team": "DEN",
-      "position": "QB",
-      "week": 11,
-      "rating": 65.2,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/zvo9xatffmqn9lnukpgk",
-      "main_stats": {
-        "expected_points": 25.0,
-        "actual_points": 14.8,
-        "season_avg": 14.0
-      },
-      "detail_stats": [
-        {
-          "label": "Pass Att",
-          "value": 35
-        },
-        {
-          "label": "Pass Yds",
-          "value": 225
-        },
-        {
-          "label": "Pass TDs",
-          "value": 1
-        },
-        {
-          "label": "Carries",
-          "value": 6
-        },
-        {
-          "label": "Rush Yds",
-          "value": 5
-        },
-        {
-          "label": "INTs",
-          "value": 1
-        }
-      ]
-    },
-    {
-      "id": "00-0041052",
-      "name": "Kaelon Black",
-      "team": "SF",
-      "position": "RB",
-      "week": 11,
-      "rating": 65.2,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/nwgkzr1ysr32jc79zfnt",
-      "main_stats": {
-        "expected_points": 7.7,
-        "actual_points": 8.0,
-        "season_avg": 5.7
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 1
-        },
-        {
-          "label": "Carries",
-          "value": 6
-        },
-        {
-          "label": "Receptions",
-          "value": 1
-        },
-        {
-          "label": "Rec Yds",
-          "value": 7
-        },
-        {
-          "label": "Rush Yds",
           "value": 8
         },
         {
-          "label": "WOPR",
-          "value": 0.07
-        }
-      ]
-    },
-    {
-      "id": "00-0040129",
-      "name": "Emeka Egbuka",
-      "team": "TB",
-      "position": "WR",
-      "week": 11,
-      "rating": 64.9,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/z224kbzs62rjuykc0vha",
-      "main_stats": {
-        "expected_points": 16.4,
-        "actual_points": 9.5,
-        "season_avg": 10.2
-      },
-      "detail_stats": [
-        {
-          "label": "Targets",
-          "value": 5
-        },
-        {
           "label": "Carries",
           "value": 0
         },
         {
           "label": "Receptions",
-          "value": 2
+          "value": 6
         },
         {
           "label": "Rec Yds",
-          "value": 18
+          "value": 60
         },
         {
           "label": "Rush Yds",
@@ -1682,27 +522,67 @@
         },
         {
           "label": "WOPR",
-          "value": 0.48
+          "value": 0.68
         }
       ]
     },
     {
-      "id": "00-0040170",
-      "name": "Elic Ayomanor",
-      "team": "TEN",
+      "id": "00-0041042",
+      "name": "Malachi Fields",
+      "team": "NYG",
       "position": "WR",
-      "week": 11,
-      "rating": 64.0,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/xozpynzjbuorn6ixdjh3",
+      "week": 12,
+      "rating": 73.5,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/tpls1aptxx9x8xaqvjtj",
       "main_stats": {
-        "expected_points": 9.6,
-        "actual_points": 8.3,
-        "season_avg": 5.9
+        "expected_points": 13.8,
+        "actual_points": 12.6,
+        "season_avg": 8.3
       },
       "detail_stats": [
         {
           "label": "Targets",
-          "value": 3
+          "value": 8
+        },
+        {
+          "label": "Carries",
+          "value": 0
+        },
+        {
+          "label": "Receptions",
+          "value": 4
+        },
+        {
+          "label": "Rec Yds",
+          "value": 140
+        },
+        {
+          "label": "Rush Yds",
+          "value": 0
+        },
+        {
+          "label": "WOPR",
+          "value": 1.03
+        }
+      ]
+    },
+    {
+      "id": "00-0040187",
+      "name": "Mitchell Evans",
+      "team": "CAR",
+      "position": "TE",
+      "week": 12,
+      "rating": 73.3,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/yruhsxdnyfaa7iswn1dp",
+      "main_stats": {
+        "expected_points": 5.2,
+        "actual_points": 8.8,
+        "season_avg": 4.8
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 4
         },
         {
           "label": "Carries",
@@ -1714,7 +594,7 @@
         },
         {
           "label": "Rec Yds",
-          "value": 27
+          "value": 19
         },
         {
           "label": "Rush Yds",
@@ -1727,22 +607,22 @@
       ]
     },
     {
-      "id": "00-0040187",
-      "name": "Mitchell Evans",
-      "team": "CAR",
-      "position": "TE",
-      "week": 11,
-      "rating": 63.9,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/yruhsxdnyfaa7iswn1dp",
+      "id": "00-0036322",
+      "name": "Justin Jefferson",
+      "team": "MIN",
+      "position": "WR",
+      "week": 12,
+      "rating": 72.9,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/tzx1iqbxxa1807m6olwj",
       "main_stats": {
-        "expected_points": 3.9,
-        "actual_points": 6.5,
-        "season_avg": 4.2
+        "expected_points": 21.0,
+        "actual_points": 15.8,
+        "season_avg": 14.1
       },
       "detail_stats": [
         {
           "label": "Targets",
-          "value": 5
+          "value": 13
         },
         {
           "label": "Carries",
@@ -1750,11 +630,11 @@
         },
         {
           "label": "Receptions",
-          "value": 5
+          "value": 8
         },
         {
           "label": "Rec Yds",
-          "value": 44
+          "value": 74
         },
         {
           "label": "Rush Yds",
@@ -1762,39 +642,119 @@
         },
         {
           "label": "WOPR",
-          "value": 0.35
+          "value": 1.09
         }
       ]
     },
     {
-      "id": "00-0033526",
-      "name": "Samaje Perine",
-      "team": "CIN",
+      "id": "00-0040142",
+      "name": "Kaleb Johnson",
+      "team": "GB",
       "position": "RB",
-      "week": 11,
-      "rating": 63.6,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/fllwhcdovol5i7xxahf6",
+      "week": 12,
+      "rating": 72.9,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/vmfywjn8szdf8m3aqnkf",
       "main_stats": {
         "expected_points": 8.1,
-        "actual_points": 10.6,
-        "season_avg": 7.2
+        "actual_points": 7.1,
+        "season_avg": 3.7
       },
       "detail_stats": [
         {
           "label": "Targets",
-          "value": 4
+          "value": 2
         },
         {
           "label": "Carries",
-          "value": 6
+          "value": 8
         },
         {
           "label": "Receptions",
-          "value": 4
+          "value": 1
         },
         {
           "label": "Rec Yds",
-          "value": 71
+          "value": 19
+        },
+        {
+          "label": "Rush Yds",
+          "value": 13
+        },
+        {
+          "label": "WOPR",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "00-0040014",
+      "name": "Kyle McCord",
+      "team": "MIA",
+      "position": "QB",
+      "week": 12,
+      "rating": 72.7,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/dyekrxw6yeuspzik5pg3",
+      "main_stats": {
+        "expected_points": 24.9,
+        "actual_points": 9.2,
+        "season_avg": 9.2
+      },
+      "detail_stats": [
+        {
+          "label": "Pass Att",
+          "value": 40
+        },
+        {
+          "label": "Pass Yds",
+          "value": 218
+        },
+        {
+          "label": "Pass TDs",
+          "value": 1
+        },
+        {
+          "label": "Carries",
+          "value": 1
+        },
+        {
+          "label": "Rush Yds",
+          "value": 11
+        },
+        {
+          "label": "INTs",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "00-0041496",
+      "name": "Jonah Coleman",
+      "team": "DEN",
+      "position": "RB",
+      "week": 12,
+      "rating": 72.7,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/qbauucaxakkhtxihuvmr",
+      "main_stats": {
+        "expected_points": 18.1,
+        "actual_points": 23.0,
+        "season_avg": 16.1
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 10
+        },
+        {
+          "label": "Carries",
+          "value": 15
+        },
+        {
+          "label": "Receptions",
+          "value": 8
+        },
+        {
+          "label": "Rec Yds",
+          "value": 46
         },
         {
           "label": "Rush Yds",
@@ -1802,22 +762,182 @@
         },
         {
           "label": "WOPR",
-          "value": 0.2
+          "value": 0.28
         }
       ]
     },
     {
-      "id": "00-0040024",
-      "name": "Darius Cooper",
-      "team": "PHI",
+      "id": "00-0040154",
+      "name": "Tai Felton",
+      "team": "MIN",
       "position": "WR",
-      "week": 11,
-      "rating": 63.6,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/pe71oe4eoyyfnq80fkxc",
+      "week": 12,
+      "rating": 72.2,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/gylfmv9ivsu0rsc1g5uo",
       "main_stats": {
-        "expected_points": 12.4,
-        "actual_points": 6.1,
-        "season_avg": 6.7
+        "expected_points": 9.8,
+        "actual_points": 5.9,
+        "season_avg": 3.5
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 1
+        },
+        {
+          "label": "Carries",
+          "value": 1
+        },
+        {
+          "label": "Receptions",
+          "value": 0
+        },
+        {
+          "label": "Rec Yds",
+          "value": 0
+        },
+        {
+          "label": "Rush Yds",
+          "value": 11
+        },
+        {
+          "label": "WOPR",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "00-0033699",
+      "name": "Austin Ekeler",
+      "team": "WAS",
+      "position": "RB",
+      "week": 12,
+      "rating": 71.7,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/sldndpn2zwt4uhkj2zks",
+      "main_stats": {
+        "expected_points": 9.9,
+        "actual_points": 7.2,
+        "season_avg": 5.1
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 4
+        },
+        {
+          "label": "Carries",
+          "value": 6
+        },
+        {
+          "label": "Receptions",
+          "value": 2
+        },
+        {
+          "label": "Rec Yds",
+          "value": 9
+        },
+        {
+          "label": "Rush Yds",
+          "value": 30
+        },
+        {
+          "label": "WOPR",
+          "value": 0.29
+        }
+      ]
+    },
+    {
+      "id": "00-0036555",
+      "name": "Chuba Hubbard",
+      "team": "CAR",
+      "position": "RB",
+      "week": 12,
+      "rating": 71.4,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/rzsvnt0pxsaize2ndhxm",
+      "main_stats": {
+        "expected_points": 21.1,
+        "actual_points": 34.1,
+        "season_avg": 22.6
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 5
+        },
+        {
+          "label": "Carries",
+          "value": 25
+        },
+        {
+          "label": "Receptions",
+          "value": 4
+        },
+        {
+          "label": "Rec Yds",
+          "value": 22
+        },
+        {
+          "label": "Rush Yds",
+          "value": 198
+        },
+        {
+          "label": "WOPR",
+          "value": 0.23
+        }
+      ]
+    },
+    {
+      "id": "00-0033077",
+      "name": "Dak Prescott",
+      "team": "DAL",
+      "position": "QB",
+      "week": 12,
+      "rating": 70.9,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/yvscmqq1qki8zfsemmcd",
+      "main_stats": {
+        "expected_points": 30.0,
+        "actual_points": 31.3,
+        "season_avg": 21.6
+      },
+      "detail_stats": [
+        {
+          "label": "Pass Att",
+          "value": 28
+        },
+        {
+          "label": "Pass Yds",
+          "value": 291
+        },
+        {
+          "label": "Pass TDs",
+          "value": 2
+        },
+        {
+          "label": "Carries",
+          "value": 2
+        },
+        {
+          "label": "Rush Yds",
+          "value": 19
+        },
+        {
+          "label": "INTs",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "00-0041558",
+      "name": "Sam Roush",
+      "team": "CHI",
+      "position": "TE",
+      "week": 12,
+      "rating": 70.5,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/gjz1in0tnn9vjssgs762",
+      "main_stats": {
+        "expected_points": 3.4,
+        "actual_points": 5.1,
+        "season_avg": 2.7
       },
       "detail_stats": [
         {
@@ -1830,11 +950,11 @@
         },
         {
           "label": "Receptions",
-          "value": 4
+          "value": 5
         },
         {
           "label": "Rec Yds",
-          "value": 59
+          "value": 31
         },
         {
           "label": "Rush Yds",
@@ -1842,27 +962,187 @@
         },
         {
           "label": "WOPR",
-          "value": 0.53
+          "value": 0.19
         }
       ]
     },
     {
-      "id": "00-0039919",
-      "name": "Rome Odunze",
-      "team": "CHI",
+      "id": "00-0041100",
+      "name": "Josh Cameron",
+      "team": "JAX",
       "position": "WR",
-      "week": 11,
-      "rating": 63.5,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/kqxetflykjn9clz04k68",
+      "week": 12,
+      "rating": 70.0,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/jwb3wyhoqqq52mfiyxxc",
       "main_stats": {
-        "expected_points": 13.5,
-        "actual_points": 12.4,
-        "season_avg": 9.9
+        "expected_points": 9.8,
+        "actual_points": 11.3,
+        "season_avg": 6.1
       },
       "detail_stats": [
         {
           "label": "Targets",
-          "value": 4
+          "value": 6
+        },
+        {
+          "label": "Carries",
+          "value": 0
+        },
+        {
+          "label": "Receptions",
+          "value": 5
+        },
+        {
+          "label": "Rec Yds",
+          "value": 58
+        },
+        {
+          "label": "Rush Yds",
+          "value": 0
+        },
+        {
+          "label": "WOPR",
+          "value": 0.41
+        }
+      ]
+    },
+    {
+      "id": "00-0039165",
+      "name": "Zach Charbonnet",
+      "team": "SEA",
+      "position": "RB",
+      "week": 12,
+      "rating": 69.7,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/cuuyog0lpxfaj0y0huvp",
+      "main_stats": {
+        "expected_points": 13.7,
+        "actual_points": 9.7,
+        "season_avg": 8.7
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 3
+        },
+        {
+          "label": "Carries",
+          "value": 15
+        },
+        {
+          "label": "Receptions",
+          "value": 3
+        },
+        {
+          "label": "Rec Yds",
+          "value": 12
+        },
+        {
+          "label": "Rush Yds",
+          "value": 58
+        },
+        {
+          "label": "WOPR",
+          "value": 0.17
+        }
+      ]
+    },
+    {
+      "id": "00-0040676",
+      "name": "Cam Ward",
+      "team": "TEN",
+      "position": "QB",
+      "week": 12,
+      "rating": 69.3,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/l7iuimdeqgmmhdzdhl67",
+      "main_stats": {
+        "expected_points": 23.9,
+        "actual_points": 22.6,
+        "season_avg": 14.9
+      },
+      "detail_stats": [
+        {
+          "label": "Pass Att",
+          "value": 36
+        },
+        {
+          "label": "Pass Yds",
+          "value": 253
+        },
+        {
+          "label": "Pass TDs",
+          "value": 1
+        },
+        {
+          "label": "Carries",
+          "value": 7
+        },
+        {
+          "label": "Rush Yds",
+          "value": 43
+        },
+        {
+          "label": "INTs",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "00-0040705",
+      "name": "Chimere Dike",
+      "team": "TEN",
+      "position": "WR",
+      "week": 12,
+      "rating": 68.9,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/jcxkarajirurpxlxl1rj",
+      "main_stats": {
+        "expected_points": 9.4,
+        "actual_points": 8.8,
+        "season_avg": 5.1
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 8
+        },
+        {
+          "label": "Carries",
+          "value": 1
+        },
+        {
+          "label": "Receptions",
+          "value": 6
+        },
+        {
+          "label": "Rec Yds",
+          "value": 27
+        },
+        {
+          "label": "Rush Yds",
+          "value": 2
+        },
+        {
+          "label": "WOPR",
+          "value": 0.39
+        }
+      ]
+    },
+    {
+      "id": "00-0037809",
+      "name": "Chig Okonkwo",
+      "team": "WAS",
+      "position": "TE",
+      "week": 12,
+      "rating": 68.8,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/pzcez6pi9tpdqkmjjnzk",
+      "main_stats": {
+        "expected_points": 9.7,
+        "actual_points": 7.9,
+        "season_avg": 7.9
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 7
         },
         {
           "label": "Carries",
@@ -1874,7 +1154,7 @@
         },
         {
           "label": "Rec Yds",
-          "value": 45
+          "value": 28
         },
         {
           "label": "Rush Yds",
@@ -1882,27 +1162,147 @@
         },
         {
           "label": "WOPR",
-          "value": 0.42
+          "value": 0.62
         }
       ]
     },
     {
-      "id": "00-0036259",
-      "name": "Jauan Jennings",
-      "team": "MIN",
-      "position": "WR",
-      "week": 11,
-      "rating": 63.4,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/g99ydreysqfoo0ucocl3",
+      "id": "00-0037252",
+      "name": "Greg Dulcich",
+      "team": "MIA",
+      "position": "TE",
+      "week": 12,
+      "rating": 68.3,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/nzqdkcpzcnspgfpflxcu",
       "main_stats": {
-        "expected_points": 6.1,
-        "actual_points": 4.5,
-        "season_avg": 2.3
+        "expected_points": 9.2,
+        "actual_points": 7.0,
+        "season_avg": 7.2
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 8
+        },
+        {
+          "label": "Carries",
+          "value": 0
+        },
+        {
+          "label": "Receptions",
+          "value": 7
+        },
+        {
+          "label": "Rec Yds",
+          "value": 48
+        },
+        {
+          "label": "Rush Yds",
+          "value": 0
+        },
+        {
+          "label": "WOPR",
+          "value": 0.37
+        }
+      ]
+    },
+    {
+      "id": "00-0039793",
+      "name": "AJ Barner",
+      "team": "SEA",
+      "position": "TE",
+      "week": 12,
+      "rating": 68.2,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/i0esiguve9if4ts5mm1q",
+      "main_stats": {
+        "expected_points": 7.3,
+        "actual_points": 8.5,
+        "season_avg": 6.7
       },
       "detail_stats": [
         {
           "label": "Targets",
           "value": 6
+        },
+        {
+          "label": "Carries",
+          "value": 0
+        },
+        {
+          "label": "Receptions",
+          "value": 4
+        },
+        {
+          "label": "Rec Yds",
+          "value": 16
+        },
+        {
+          "label": "Rush Yds",
+          "value": 0
+        },
+        {
+          "label": "WOPR",
+          "value": 0.48
+        }
+      ]
+    },
+    {
+      "id": "00-0040198",
+      "name": "Ollie Gordon II",
+      "team": "MIA",
+      "position": "RB",
+      "week": 12,
+      "rating": 68.1,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/bv33rgypaauv7sealwkr",
+      "main_stats": {
+        "expected_points": 16.0,
+        "actual_points": 14.2,
+        "season_avg": 12.2
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 7
+        },
+        {
+          "label": "Carries",
+          "value": 16
+        },
+        {
+          "label": "Receptions",
+          "value": 7
+        },
+        {
+          "label": "Rec Yds",
+          "value": 48
+        },
+        {
+          "label": "Rush Yds",
+          "value": 65
+        },
+        {
+          "label": "WOPR",
+          "value": 0.28
+        }
+      ]
+    },
+    {
+      "id": "00-0041523",
+      "name": "Caleb Douglas",
+      "team": "MIA",
+      "position": "WR",
+      "week": 12,
+      "rating": 67.8,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/h0ds6lir4svszjcpc3hr",
+      "main_stats": {
+        "expected_points": 18.7,
+        "actual_points": 7.7,
+        "season_avg": 10.5
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 9
         },
         {
           "label": "Carries",
@@ -1914,7 +1314,7 @@
         },
         {
           "label": "Rec Yds",
-          "value": 20
+          "value": 49
         },
         {
           "label": "Rush Yds",
@@ -1922,22 +1322,22 @@
         },
         {
           "label": "WOPR",
-          "value": 0.33
+          "value": 0.58
         }
       ]
     },
     {
-      "id": "00-0035021",
-      "name": "Ashton Dulin",
-      "team": "IND",
+      "id": "00-0040170",
+      "name": "Elic Ayomanor",
+      "team": "TEN",
       "position": "WR",
-      "week": 11,
-      "rating": 63.3,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/m3kvcazbtr2h47ik4ivg",
+      "week": 12,
+      "rating": 67.4,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/xozpynzjbuorn6ixdjh3",
       "main_stats": {
-        "expected_points": 7.0,
-        "actual_points": 7.3,
-        "season_avg": 4.0
+        "expected_points": 10.3,
+        "actual_points": 9.8,
+        "season_avg": 6.3
       },
       "detail_stats": [
         {
@@ -1954,7 +1354,7 @@
         },
         {
           "label": "Rec Yds",
-          "value": 30
+          "value": 28
         },
         {
           "label": "Rush Yds",
@@ -1962,31 +1362,231 @@
         },
         {
           "label": "WOPR",
-          "value": 0.36
+          "value": 0.38
         }
       ]
     },
     {
-      "id": "00-0040666",
-      "name": "Omarion Hampton",
-      "team": "LAC",
-      "position": "RB",
-      "week": 11,
-      "rating": 63.2,
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/lf2jxvxnbexlinoydbej",
+      "id": "00-0041094",
+      "name": "Bauer Sharp",
+      "team": "TB",
+      "position": "TE",
+      "week": 12,
+      "rating": 67.4,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/xqj8rk6okp7eobbv5hps",
       "main_stats": {
-        "expected_points": 12.2,
-        "actual_points": 11.3,
-        "season_avg": 10.0
+        "expected_points": 2.0,
+        "actual_points": 2.2,
+        "season_avg": 1.1
       },
       "detail_stats": [
         {
           "label": "Targets",
+          "value": 4
+        },
+        {
+          "label": "Carries",
+          "value": 0
+        },
+        {
+          "label": "Receptions",
+          "value": 3
+        },
+        {
+          "label": "Rec Yds",
+          "value": 36
+        },
+        {
+          "label": "Rush Yds",
+          "value": 0
+        },
+        {
+          "label": "WOPR",
+          "value": 0.17
+        }
+      ]
+    },
+    {
+      "id": "00-0039816",
+      "name": "Anthony Gould",
+      "team": "IND",
+      "position": "WR",
+      "week": 12,
+      "rating": 67.2,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/ewbv5owedaf1ixcfaidy",
+      "main_stats": {
+        "expected_points": 6.0,
+        "actual_points": 6.2,
+        "season_avg": 2.4
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 2
+        },
+        {
+          "label": "Carries",
+          "value": 0
+        },
+        {
+          "label": "Receptions",
+          "value": 1
+        },
+        {
+          "label": "Rec Yds",
+          "value": 61
+        },
+        {
+          "label": "Rush Yds",
+          "value": 0
+        },
+        {
+          "label": "WOPR",
+          "value": 0.29
+        }
+      ]
+    },
+    {
+      "id": "00-0041547",
+      "name": "KC Concepcion",
+      "team": "CLE",
+      "position": "WR",
+      "week": 12,
+      "rating": 67.1,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/evzxqxsyr1m3ohchqcan",
+      "main_stats": {
+        "expected_points": 14.1,
+        "actual_points": 13.9,
+        "season_avg": 10.3
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 8
+        },
+        {
+          "label": "Carries",
+          "value": 1
+        },
+        {
+          "label": "Receptions",
+          "value": 5
+        },
+        {
+          "label": "Rec Yds",
+          "value": 62
+        },
+        {
+          "label": "Rush Yds",
+          "value": 1
+        },
+        {
+          "label": "WOPR",
+          "value": 0.51
+        }
+      ]
+    },
+    {
+      "id": "00-0033537",
+      "name": "Deshaun Watson",
+      "team": "CLE",
+      "position": "QB",
+      "week": 12,
+      "rating": 67.1,
+      "headshot": "https://static.www.nfl.com/image/private/f_auto,q_auto,w_512/league/otfs2docj6eahaebo5xn",
+      "main_stats": {
+        "expected_points": 28.2,
+        "actual_points": 17.3,
+        "season_avg": 16.1
+      },
+      "detail_stats": [
+        {
+          "label": "Pass Att",
+          "value": 37
+        },
+        {
+          "label": "Pass Yds",
+          "value": 270
+        },
+        {
+          "label": "Pass TDs",
           "value": 1
         },
         {
           "label": "Carries",
-          "value": 14
+          "value": 4
+        },
+        {
+          "label": "Rush Yds",
+          "value": 26
+        },
+        {
+          "label": "INTs",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "00-0039915",
+      "name": "Ladd McConkey",
+      "team": "LAC",
+      "position": "WR",
+      "week": 12,
+      "rating": 67.0,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/q2sk7yforrkiusvruo1o",
+      "main_stats": {
+        "expected_points": 13.8,
+        "actual_points": 13.0,
+        "season_avg": 9.8
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 6
+        },
+        {
+          "label": "Carries",
+          "value": 0
+        },
+        {
+          "label": "Receptions",
+          "value": 2
+        },
+        {
+          "label": "Rec Yds",
+          "value": 38
+        },
+        {
+          "label": "Rush Yds",
+          "value": 0
+        },
+        {
+          "label": "WOPR",
+          "value": 0.48
+        }
+      ]
+    },
+    {
+      "id": "00-0034348",
+      "name": "Courtland Sutton",
+      "team": "DEN",
+      "position": "WR",
+      "week": 12,
+      "rating": 67.0,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/kqwmqcrlrwmqcvfuguhs",
+      "main_stats": {
+        "expected_points": 12.3,
+        "actual_points": 5.6,
+        "season_avg": 5.9
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 8
+        },
+        {
+          "label": "Carries",
+          "value": 0
         },
         {
           "label": "Receptions",
@@ -1998,11 +1598,411 @@
         },
         {
           "label": "Rush Yds",
-          "value": 89
+          "value": 0
         },
         {
           "label": "WOPR",
-          "value": 0.05
+          "value": 0.62
+        }
+      ]
+    },
+    {
+      "id": "00-0041048",
+      "name": "Ted Hurst III",
+      "team": "TB",
+      "position": "WR",
+      "week": 12,
+      "rating": 65.9,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/mmf6qmo6a2evw4feupcm",
+      "main_stats": {
+        "expected_points": 9.7,
+        "actual_points": 10.1,
+        "season_avg": 6.4
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 6
+        },
+        {
+          "label": "Carries",
+          "value": 0
+        },
+        {
+          "label": "Receptions",
+          "value": 3
+        },
+        {
+          "label": "Rec Yds",
+          "value": 46
+        },
+        {
+          "label": "Rush Yds",
+          "value": 0
+        },
+        {
+          "label": "WOPR",
+          "value": 0.4
+        }
+      ]
+    },
+    {
+      "id": "00-0033526",
+      "name": "Samaje Perine",
+      "team": "CIN",
+      "position": "RB",
+      "week": 12,
+      "rating": 65.9,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/fllwhcdovol5i7xxahf6",
+      "main_stats": {
+        "expected_points": 8.8,
+        "actual_points": 11.3,
+        "season_avg": 7.2
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 0
+        },
+        {
+          "label": "Carries",
+          "value": 14
+        },
+        {
+          "label": "Receptions",
+          "value": 0
+        },
+        {
+          "label": "Rec Yds",
+          "value": 0
+        },
+        {
+          "label": "Rush Yds",
+          "value": 64
+        },
+        {
+          "label": "WOPR",
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "id": "00-0039732",
+      "name": "Bo Nix",
+      "team": "DEN",
+      "position": "QB",
+      "week": 12,
+      "rating": 65.4,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/zvo9xatffmqn9lnukpgk",
+      "main_stats": {
+        "expected_points": 27.1,
+        "actual_points": 10.2,
+        "season_avg": 13.1
+      },
+      "detail_stats": [
+        {
+          "label": "Pass Att",
+          "value": 40
+        },
+        {
+          "label": "Pass Yds",
+          "value": 169
+        },
+        {
+          "label": "Pass TDs",
+          "value": 0
+        },
+        {
+          "label": "Carries",
+          "value": 1
+        },
+        {
+          "label": "Rush Yds",
+          "value": 7
+        },
+        {
+          "label": "INTs",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "00-0036554",
+      "name": "Nico Collins",
+      "team": "HOU",
+      "position": "WR",
+      "week": 12,
+      "rating": 64.9,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/pyevyueqikk1vbkh9ju1",
+      "main_stats": {
+        "expected_points": 20.4,
+        "actual_points": 18.5,
+        "season_avg": 16.3
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 8
+        },
+        {
+          "label": "Carries",
+          "value": 0
+        },
+        {
+          "label": "Receptions",
+          "value": 6
+        },
+        {
+          "label": "Rec Yds",
+          "value": 102
+        },
+        {
+          "label": "Rush Yds",
+          "value": 0
+        },
+        {
+          "label": "WOPR",
+          "value": 0.66
+        }
+      ]
+    },
+    {
+      "id": "00-0036887",
+      "name": "Luke Farrell",
+      "team": "SF",
+      "position": "TE",
+      "week": 12,
+      "rating": 64.4,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/kdq2zratulrdsv4ykugy",
+      "main_stats": {
+        "expected_points": 1.8,
+        "actual_points": 1.1,
+        "season_avg": 0.9
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 2
+        },
+        {
+          "label": "Carries",
+          "value": 0
+        },
+        {
+          "label": "Receptions",
+          "value": 1
+        },
+        {
+          "label": "Rec Yds",
+          "value": 5
+        },
+        {
+          "label": "Rush Yds",
+          "value": 0
+        },
+        {
+          "label": "WOPR",
+          "value": 0.11
+        }
+      ]
+    },
+    {
+      "id": "00-0034827",
+      "name": "DJ Moore",
+      "team": "BUF",
+      "position": "WR",
+      "week": 12,
+      "rating": 64.4,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/tmiale9dvql5ol2xmhf1",
+      "main_stats": {
+        "expected_points": 15.0,
+        "actual_points": 15.3,
+        "season_avg": 11.9
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 6
+        },
+        {
+          "label": "Carries",
+          "value": 0
+        },
+        {
+          "label": "Receptions",
+          "value": 2
+        },
+        {
+          "label": "Rec Yds",
+          "value": 15
+        },
+        {
+          "label": "Rush Yds",
+          "value": 0
+        },
+        {
+          "label": "WOPR",
+          "value": 0.87
+        }
+      ]
+    },
+    {
+      "id": "00-0036422",
+      "name": "Adam Trautman",
+      "team": "DEN",
+      "position": "TE",
+      "week": 12,
+      "rating": 64.3,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/bqsgkwkfolczyrxmdp1j",
+      "main_stats": {
+        "expected_points": 3.1,
+        "actual_points": 4.8,
+        "season_avg": 3.2
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 2
+        },
+        {
+          "label": "Carries",
+          "value": 0
+        },
+        {
+          "label": "Receptions",
+          "value": 2
+        },
+        {
+          "label": "Rec Yds",
+          "value": 17
+        },
+        {
+          "label": "Rush Yds",
+          "value": 0
+        },
+        {
+          "label": "WOPR",
+          "value": 0.08
+        }
+      ]
+    },
+    {
+      "id": "00-0040583",
+      "name": "Woody Marks",
+      "team": "HOU",
+      "position": "RB",
+      "week": 12,
+      "rating": 63.8,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/ksk0fjj4bl9jvfh2s0rm",
+      "main_stats": {
+        "expected_points": 12.8,
+        "actual_points": 8.2,
+        "season_avg": 8.7
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 7
+        },
+        {
+          "label": "Carries",
+          "value": 7
+        },
+        {
+          "label": "Receptions",
+          "value": 4
+        },
+        {
+          "label": "Rec Yds",
+          "value": 35
+        },
+        {
+          "label": "Rush Yds",
+          "value": 13
+        },
+        {
+          "label": "WOPR",
+          "value": 0.29
+        }
+      ]
+    },
+    {
+      "id": "00-0033119",
+      "name": "Jacoby Brissett",
+      "team": "BAL",
+      "position": "QB",
+      "week": 12,
+      "rating": 63.7,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/qjswiunczrn5xmdiqhlz",
+      "main_stats": {
+        "expected_points": 25.4,
+        "actual_points": 13.3,
+        "season_avg": 13.7
+      },
+      "detail_stats": [
+        {
+          "label": "Pass Att",
+          "value": 27
+        },
+        {
+          "label": "Pass Yds",
+          "value": 251
+        },
+        {
+          "label": "Pass TDs",
+          "value": 1
+        },
+        {
+          "label": "Carries",
+          "value": 4
+        },
+        {
+          "label": "Rush Yds",
+          "value": 4
+        },
+        {
+          "label": "INTs",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "00-0036429",
+      "name": "Charlie Woerner",
+      "team": "ATL",
+      "position": "TE",
+      "week": 12,
+      "rating": 63.5,
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto,w_512/league/wubpwkurzpoj7n5gkvga",
+      "main_stats": {
+        "expected_points": 1.5,
+        "actual_points": 3.7,
+        "season_avg": 2.0
+      },
+      "detail_stats": [
+        {
+          "label": "Targets",
+          "value": 2
+        },
+        {
+          "label": "Carries",
+          "value": 1
+        },
+        {
+          "label": "Receptions",
+          "value": 2
+        },
+        {
+          "label": "Rec Yds",
+          "value": 10
+        },
+        {
+          "label": "Rush Yds",
+          "value": 11
+        },
+        {
+          "label": "WOPR",
+          "value": 0.15
         }
       ]
     }
